@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="codigo.js"></script>
+</head>
+
+<body>
+    
+    
+    <nav class="navbar">
+        <div class="logo">
+            <p>Pablo Flores</p>
+        </div>
+        <ul class="links">
+            <li><a href="#presentacion">Inicio</a></li>
+            <li><a href="#informacion">Sobre Mi</a></li>
+            <li><a href="#conocimientos">Conocimientos</a></li>   
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="presentacion" class="presentacion">
+        <h2 class="titulo">
+            Bienvenida/o, soy Pablo
+            <span class="subtitulo"> Desarrollador FrontEnd</span>
+        </h2>
+        <div class="imagenPresentacion">
+            <img class="imagenProgramador" src="programadoranimado.png" alt="Programador animado">
+        </div>
+    </section>
+    
+    <section id="informacion">
+        <section id="sobreMi" class="sobreMi">
+            <h2 class="TituloSobreMi">
+                Hola, soy Pablo, estudiante de la Tecnicatura en Programación en la Universidad Tecnológica Nacional (UTN).
+            </h2>
+        </section>
+            <section class="TextoSobreMi">
+                <p>Me apasiona el desarrollo web y la programación en general. Cuento con experiencia en proyectos utilizando HTML,
+                    CSS, JavaScript, React, Tailwind y C++, lo que me ha permitido desarrollar una base en frontend y lógica de programación.</p>
+                <p>Me considero una persona sociable, con facilidad para el trabajo en equipo, actitud proactiva y un fuerte sentido de la responsabilidad. 
+                    Siempre estoy en busca de nuevos desafíos para seguir aprendiendo y creciendo profesionalmente.</p>
+            </section>
+        
+    </section>
+    
+    <section id="conocimientos">
+        <div class="imagenesConocimientos">    
+            <img class="TamañoImgConocimientos" src="https://conclase.net/imagen/c/curso/C++logo.svg" alt="imagen c++">
+            <img class="TamañoImgConocimientos" src="https://static.vecteezy.com/system/resources/previews/001/416/705/non_2x/html5-emblem-orange-shield-and-white-text-vector.jpg" alt="imagen html">
+            <img class="TamañoImgConocimientos" src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" alt="imagen css" >
+            <img class="TamañoImgConocimientos" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/1200px-Unofficial_JavaScript_logo_2.svg.png" alt="imagen js" >
+            <img class="TamañoImgConocimientos" src="https://images.icon-icons.com/2415/PNG/512/react_original_wordmark_logo_icon_146375.png" alt="imagen react" >
+            <img class="TamañoImgConocimientos" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXaD-djE2WqslZ2M253kGP1eCddqphwHq_EA&s" alt="imagen tailwind" >
+            <img class="TamañoImgConocimientos" src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg" alt="imagen c#" >
+            <img class="TamañoImgConocimientos" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuft9exYrY5vgyI3H_3vwn0qoFNwB7WngkeQ&s" alt="imagen github" >
+        </div>
+    </section>
+    
+    <section id="proyectos" class="proyectos">
+        <div class="proyectosContainer">
+            <div class="cardProyecto">
+                <img class="imagenProyecto" src="ecommerce.jpg" alt="Ecommerce">
+                <div class="infoProyecto">
+                    <h3 class="tituloProyecto">Ecommerce</h3>
+                    <a href="https://67d045f64600fd38282bba92--beamish-paprenjak-47613c.netlify.app/" target="_blank" rel="noopener noreferrer">
+                        <button class="botonProyecto">Ver proyecto</button>
+                    </a>
+                </div>
+                <p class="tecnologias">React, JavaScript y TailwindCSS</p>
+            </div>
+
+            <div class="cardProyecto">
+                <img class="imagenProyecto" src="juegodados.webp" alt="Juego de dados">
+                <div class="infoProyecto">
+                    <h3 class="tituloProyecto">Juego de dados</h3>
+                    <a href="https://github.com/fpablogaston/JuegoDadosCpp.git" target="_blank" rel="noopener noreferrer">
+                        <button class="botonProyecto">Ver proyecto</button>
+                    </a>
+                </div>
+                <p class="tecnologias">C++</p>
+            </div>
+    
+            <div class="cardProyecto">
+                <img class="imagenProyecto" src="imagen principal carrusel 2.jpg" alt="Proyecto Coder House">
+                <div class="infoProyecto">
+                    <h3 class="tituloProyecto">Proyecto Coder House</h3>
+                    <a href="https://proyectohtmlcoder.netlify.app/" target="_blank" rel="noopener noreferrer">
+                        <button class="botonProyecto">Ver proyecto</button>
+                    </a>
+                </div>
+                <p class="tecnologias">Html y Css</p>
+            </div>
+        </div>
+
+    </section>
+    
+
+    <section id="contacto" class="contacto">
+        <h2 class="tituloContacto">Contacto</h2>
+        <form class="formularioContacto">
+            <div class="campo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            
+            <div class="campo">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="campo">
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono">
+            </div>
+            
+            <div class="campo">
+                <label for="empresa">Empresa:</label>
+                <input type="text" id="empresa" name="empresa">
+            </div>
+            
+            <div class="campo">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+            </div>
+            
+            <button type="submit" class="botonContacto" onclick="enviarMensaje()">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <section id="redes" class="redes">
+            <div class="botonesRedes">
+                <a href="https://docs.google.com/document/d/1VEYBs4aHje1NBvr2X3-7NUP2N6dKAAoo/edit" target="_blank" rel="noopener noreferrer">
+                    <button class="botonRed">Curriculum</button>
+                </a>
+                <a href="https://www.linkedin.com/in/pablo-flores-b36971274" target="_blank" rel="noopener noreferrer">
+                    <img class="iconoLinkedin" src="https://cdn-icons-png.flaticon.com/512/3488/3488338.png" alt="icono linkedin">
+                </a>
+            </div>
+    </section>
+    </footer>
+</body>
+</html>
